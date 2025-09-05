@@ -1,0 +1,532 @@
+* {
+    margin: 0;
+    padding: 0;
+    scrollbar-width: none;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    min-width: 900px;
+    padding-left: 150px;
+    padding-right: 150px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.text_active {
+    color: #1B75BB;
+    border-bottom: 2px solid #333;
+}
+
+.li {
+    margin: 10px 0px 10px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    list-style: none;
+    font-weight: bolder;
+}
+
+.a {
+    text-decoration: none;
+    color: #afafaf;
+    font-weight: bolder;
+
+}
+
+.a:hover {
+    color: #000;
+    transition: all ease-in 0.3s;
+}
+
+/* opshi narsala tugadi */
+header {
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+    background-image: url("../pic/1\ bg\ pic.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.b_ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+
+.b_ul li {
+    margin-left: 50px;
+}
+
+.b_ul li a {
+    text-transform: capitalize;
+    overflow: hidden;
+    text-decoration: none;
+    font-size: 20px;
+    color: #000;
+
+}
+
+.b_ul li a:hover {
+    transform: translate(3s);
+    transition: all ease-in 0.2s;
+    color: #1B75BB;
+}
+
+.bn_btn {
+    width: 140px;
+    height: 50px;
+    background-color: #1B75BB;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.bn_btn:hover {
+    background-color: #345f80;
+    transition: all ease-in 0.2s;
+}
+
+.bn_btn:active {
+    background-color: #4eb2ff;
+}
+
+
+
+/* head */
+.head {
+    margin-top: 20px;
+}
+
+.head h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0091ff;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+.head h1 {
+    font-size: 60px;
+    display: flex;
+}
+
+.head p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #7c7c7c;
+    margin-bottom: 30px;
+}
+
+
+/* main */
+main {
+    width: 100%;
+    height: 400vh;
+}
+
+.mainDiv1 {
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.mainDiv1 picture img {
+    width: 100%;
+}
+
+.mainDiv1 div {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 60px;
+}
+
+.mainDiv1 div p {
+    color: #1B75BB;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.mainDiv1 div h1 {
+    margin-bottom: 20px;
+
+}
+
+
+
+
+.mainDiv2 {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.mainDiv2 h1 {
+    margin-bottom: 30px;
+}
+
+.mainDiv2 h3 {
+    font-weight: lighter;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #afafaf;
+}
+
+.mainDiv2 .box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+
+}
+
+.mainDiv2 .box .card {
+    width: 250px;
+    height: 230px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #afafaf;
+    text-align: center;
+    margin: 20px;
+    cursor: pointer;
+}
+
+.mainDiv2 .box .card img {
+    width: 80px;
+    margin-top: 10px;
+}
+
+.mainDiv2 .box .card h1 {
+    margin: 10px 0 10px 0;
+    font-size: 20px;
+}
+
+.mainDiv2 .box .card p {
+    color: #afafaf;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mainDiv2 .box .card:hover {
+    box-shadow: #333 1px 0px 10px 0;
+    transition: all ease-in 0.2s;
+}
+
+.mainDiv2 .box .card:active {
+    background-color: #e9e9e9;
+    transition: all ease-in 0s;
+}
+
+
+
+
+
+
+
+.mainDiv3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+
+}
+
+.ahg h1 {
+    margin-top: -100px;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.ahg p {
+    font-size: 15px;
+    color: #afafaf;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 20px;
+
+}
+
+/* .md3card {
+    margin: 20px;
+} */
+
+.md3card img {
+    width: 31rem;
+
+}
+
+.md3card {
+    position: relative;
+    margin: 20px 10px;
+}
+
+.md3card .intext {
+    width: 250px;
+    height: 140px;
+    background-color: #ffffff3b;
+    backdrop-filter: blur(5px);
+    border-radius: 8px;
+    position: absolute;
+    bottom: 4px;
+    /* top: 111rem; */
+    /* border: 2px solid #000; */
+    transition: all ease-in-out 0.3s;
+    padding: 25px;
+}
+
+.md3card .intext:hover {
+    background-color: #ffffff3b;
+    backdrop-filter: blur(1px);
+
+}
+
+.intext div {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 15px;
+
+
+}
+
+.intext div h1 {
+    font-size: 20px;
+}
+
+.intext button {
+    width: 100px;
+    height: 40px;
+}
+
+
+
+
+
+.mainDiv4 {
+    margin: 20px 0px;
+}
+
+.md4d1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.md4d1 h1 {
+
+    font-weight: lighter;
+}
+
+.md4d2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0px;
+    /* flex-wrap: wrap; */
+}
+
+.md4d2Cart {
+    padding: 20px 10px;
+    width: 400px;
+    height: 250px;
+    /* background-color: #fcfcfc; */
+    /* border: 1px solid #afafaf; */
+    box-shadow: 0px 0px 10px 1px rgba(0, 0, 0, 0.137);
+    color: #afafaf;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 0 15px;
+    transition: all ease-in 0.3s;
+
+
+}
+.md4d2Cart p{
+    margin: 10px 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    /* color: #afafaf; */
+}
+.md4d2Cart h1{
+    /* color: #5e5e5e; */
+
+    font-size: 20px;
+}
+.md4d2Cart:hover{
+    color: #000;
+}
+
+
+
+.mainDiv5{
+    text-align: center;
+    margin: 100px 0px;
+}
+.mainDiv5 p{
+    font-weight: bold;
+    color: #7c7c7c;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    margin: 20px 0px;
+}
+ .mainDiv5 h1 {
+margin: 30px 0px;
+
+ }
+.mainDiv5 form{
+    margin: 0px 0px 50px 0px;
+}
+
+
+
+
+
+
+
+
+/* footer */
+footer {
+    font-weight: lighter;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+    /* background-color: #9c9c9c; */
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ft_div1 {
+    margin-left: 0;
+    width: 20%;
+}
+
+.ft_div1 picture img {
+    margin-left: -30px;
+}
+
+.ft_div1 h3 {
+    margin-top: -30px;
+    margin-bottom: 30px;
+    font-weight: lighter;
+    color: #afafaf;
+    font-size: 15px;
+
+}
+
+.ft_div1 p {
+    color: #afafaf;
+
+}
+
+
+.ft_div2 h2 {
+    color: #000;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.ft_div2 ul li {
+    margin: 10px 0px 10px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    list-style: none;
+    font-weight: bolder;
+}
+
+.ft_div2 ul li a {
+    text-decoration: none;
+    color: #afafaf;
+    font-weight: bolder;
+
+}
+
+.ft_div2 ul li a:hover {
+    color: #000;
+    transition: all ease-in 0.3s;
+}
+
+
+
+.ft_div3 h2 {
+    color: #000;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+
+
+.submitEmailDiv h2 {
+    color: #000;
+    font-size: 20px;
+    margin-top: -30px;
+    margin-bottom: 30px;
+}
+
+.subscription .emailInput {
+    width: 200px;
+    height: 50px;
+    margin-right: -5px;
+    padding-left: 10px;
+    border: #7c7c7c solid 0.5px;
+    border-radius: 5px 0 0 5px;
+}
+
+.subscription .submit-email {
+    width: 80px;
+    height: 50px;
+    background-color: #1B75BB;
+    color: #fff;
+    border-radius: 0 5px 5px 0;
+    border: none;
+}
+
+.subscription .submit-email:active {
+    background-color: #3b74a0;
+}
+/* Loader ekran */
+    #loader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    /* Progress container */
+    .progress-container {
+      width: 300px;
+      height: 15px;
+      background: #eee;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    /* Progress bar */
+    .progress-bar {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #3498db, #2ecc71);
+      border-radius: 10px;
+      transition: width 0.1s linear;
+    }
+
+    /* Asosiy sahifa */
+    #content {
+      display: none;
+      padding: 20px;
+      text-align: center;
+    }
